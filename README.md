@@ -34,6 +34,3 @@ MoneyTrack adalah aplikasi pencatatan keuangan pribadi sederhana berbasis Androi
 6. Simpan transaksi pengeluaran, misalnya `Makan` sebesar `75000`: pengeluaran bertambah dan saldo berkurang.
 7. Tutup lalu buka kembali aplikasi: transaksi sebelumnya harus tetap tampil.
 8. Coba tombol Batal: halaman tambah transaksi harus tertutup tanpa menyimpan data.
-
-## Catatan tugas
-Instruksi dosen meminta studi kasus sendiri dan penerapan materi sesi 1 sampai 5. Project ini menggunakan studi kasus pengelolaan keuangan pribadi. Komponen dan alur di atas dapat dijelaskan dalam video beserta source code. Cocokkan kembali istilah/topik sesi 1–5 dengan modul kuliah yang diberikan dosen agar penjelasan video mengikuti materi kelas secara persis.
